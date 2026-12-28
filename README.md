@@ -18,18 +18,6 @@ The objective is to strengthen my programming fundamentals, logical thinking, pr
 - Basic mathematical and logical programming exercises
 - Development environment and GitHub setup
 
-### Week 2 – To be updated
-
-- Learning concepts and programming exercises
-- Problem-solving activities
-- Practical coding assignments
-
-### Week 3 – To be updated
-
-- Advanced programming practice
-- Coding challenges and implementation
-- Learning outcomes and supporting evidence
-
 ## Technologies and Tools
 
 - C++
