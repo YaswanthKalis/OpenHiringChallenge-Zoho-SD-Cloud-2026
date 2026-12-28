@@ -1,4 +1,4 @@
-# Zoho Coding / Hiring Challenges – OpenHiring Challenge
+# Zoho Coding – OpenHiring Challenge
 
 ## About
 
